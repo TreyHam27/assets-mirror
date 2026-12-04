@@ -1,8 +1,8 @@
 {
-  "version": "1.65.1",
+  "version": "1.66.0",
   "protocol": 24,
-  "bytes": 1420508,
-  "sha256": "0f46d14262ed425f79d6cc761e53ce5561bcbad373558d2f6eef1d83dfc8d398",
-  "sig": "p6Xu/W+j3GrjQLzhjwbxsxmB2iYYEs6dslil4CsYlFDN13srStlR1ei+D/3u0SwcLeAhD1l0WUEfjpqhrquNhg==",
+  "bytes": 1449609,
+  "sha256": "a55a9e804fe493053102861067be1b6c224a0595e1e9e8ae9f39769558b52f95",
+  "sig": "AKaPcEbA2q7Rewxq3DVIEejXh2AHzCzjXYD2/c8nGuW+y4cLTsf1/27pwy/sQrSFOyAOLe1DG5V9fPnlH8971Q==",
   "page": "https://pixeljump.online/portable/"
 }
